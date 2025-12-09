@@ -1,0 +1,8 @@
+torch
+torchvision
+torchaudio
+fastapi
+uvicorn
+streamlit
+transformers
+requests
